@@ -21,4 +21,6 @@
   The Perspective Camera Model   
 * Camera Calibration - Trucco Verri   
   Direct Parameter Calibration   
-* Video based Automatic Evaluation   of White Line following Robot with Adaptive Cruise Control - Khalid Waseem
+* Video based Automatic Evaluation of White Line following Robot with Adaptive Cruise Control - Khalid Waseem
+* OReilly Learning OpenCV - concepts   
+* INTRODUCTION TO MATLAB FOR ENGINEERING STUDENTS - David Houcque Northwestern University
