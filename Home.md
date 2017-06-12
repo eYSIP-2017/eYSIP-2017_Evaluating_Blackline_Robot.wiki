@@ -24,3 +24,11 @@
 * Video based Automatic Evaluation of White Line following Robot with Adaptive Cruise Control - Khalid Waseem
 * OReilly Learning OpenCV - concepts   
 * INTRODUCTION TO MATLAB FOR ENGINEERING STUDENTS - David Houcque Northwestern University
+
+## Week 2(01-06-2017 to 07-06-2017):
+* Rectangular Window - Algorithm
+* Event detection - Algorithm
+* Initial Point Detection - Algorithm
+* Comparison Algorithm
+* 720 Images Captured - For 36 different orientations of 5 distinct positions and 4 patch sizes
+* program to generate ideal and practical(with few errors) file for testing
